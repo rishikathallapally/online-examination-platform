@@ -6,9 +6,8 @@ The application includes exam navigation, automatic scoring, progress saving, an
 
 ## 🌐 Project Links
 
-- **🚀 Live Website:** https://rishikathallapally.github.io/online-examination-platform/
-- **💻 GitHub Repository:** https://github.com/rishikathallapally/online-examination-platform
-- **👩‍💻 GitHub Profile:** https://github.com/rishikathallapally
+- **🚀 Live Website:** [View Live Demo](https://rishikathallapally.github.io/online-examination-platform/)
+- **💻 GitHub Repository:** [View Project](https://github.com/rishikathallapally/online-examination-platform)
 
 ## ✨ Features
 
